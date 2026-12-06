@@ -1,0 +1,33 @@
+# How to survive awakening
+
+brief practical tips for the journey.
+
+
+## Awakening and Investigation can be tough on the nervous system
+
+> Disclaimer: I have no idea if it's the nervous system or something else. It's a good enough description.
+
+At times it may feel like a lot.
+To wind things down it helps to dance, take walks, feel your feet, do Qi Gong, do strength training, stretch your muscles. 
+
+A lot helps to ease this.
+
+
+## You don't have to push beyond frustration and distress
+
+You simply don't have to. It might not be needed or serve you.
+You won't stay in your comfort zone with this, but also:
+Lot's of teachings (zen and onepointedness) can evoke this stoic image of a heroic pushing far beyond your limits.
+Please don't.
+
+
+## Should I meditate more?
+
+It likely won't serve to worry about that.
+Don't overemphasis what you believe is needed for that.
+Going on retreat, retreating into a hut in the mountains, vigurious meditation practice, shants, revering the buddha, doing yoga.
+I'm really sure a lot of that can help, but if it isn't for you, don't worry about it.
+This awakening stuff isn't that complicated.
+That being said, do you feel like meditating? Grab that cushion, sit and enjoy!
+
+
