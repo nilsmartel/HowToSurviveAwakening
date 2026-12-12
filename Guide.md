@@ -31,3 +31,15 @@ This awakening stuff isn't that complicated.
 That being said, do you feel like meditating? Grab that cushion, sit and enjoy!
 
 
+## Expectations may be very elusive.
+You can find their signature
+in struggle, in doubt, in judgement.
+
+A sense may arise of:
+“Am I doing this right? This is not right, I am doing this wrong!”
+
+Lovely, what is the basis of your judgement, what are you comparing against? That is the signature of expectation!
+
+Not every expectation is harmful,
+Not a single expectation is needed.
+It may serve to have some trust, some faith, directed at nothing in particular
