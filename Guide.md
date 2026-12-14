@@ -54,3 +54,10 @@ if there's something you're not seeing, there is expectation.
 When looking, Attention and stories/thoughts are often both present.
 Attention is more useful than stories.
 
+
+## Haven't I seen through X? Why am I confused again
+
+If confusion is what you find yourself confronted with, 
+pay attention to that confusion and that, which is confused.
+You can ignore that you have seen through X, that part of you is not relevant right now.
+It is also not endangered by this.
