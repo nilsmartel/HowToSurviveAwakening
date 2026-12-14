@@ -50,3 +50,7 @@ You're full, undivided attention is enough to resolve anything with time.
 You may be surprised that "full attention" actually feels and looks like.
 If there is expectation about what that feels and looks like, you will not see something.
 if there's something you're not seeing, there is expectation.
+
+When looking, Attention and stories/thoughts are often both present.
+Attention is more useful than stories.
+
