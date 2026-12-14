@@ -47,8 +47,8 @@ It may serve to have some trust, some faith, directed at nothing in particular
 ## Attention and Looking
 
 You're full, undivided attention is enough to resolve anything with time.
-You may be surprised that "full attention" actually feels and looks like.
-If there is expectation about what that feels and looks like, you will not see something.
+You're full attention may not be what you think it is.
+If there is expectation about what that feels and looks like, you will overlook something.
 if there's something you're not seeing, there is expectation.
 
 When looking, Attention and stories/thoughts are often both present.
