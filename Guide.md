@@ -39,6 +39,7 @@ A sense may arise of:
 “Am I doing this right? This is not right, I am doing this wrong!”
 
 Lovely, what is the basis of your judgement, what are you comparing against? That is the signature of expectation!
+Judgement and expectations appear together.
 
 Not every expectation is harmful,
 Not a single expectation is needed.
